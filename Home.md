@@ -75,3 +75,6 @@ R
 
 ## 正誤表
 * [[正誤表|Errata]]
+
+## アンケート
+* [受講後、アンケートにご協力ください](https://goo.gl/forms/8xrQv1Ls7NMBcwCw2)
