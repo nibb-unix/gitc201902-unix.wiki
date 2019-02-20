@@ -16,6 +16,21 @@
 
 [[program|program]] 
 
+## 講義資料 
+
+カラー版PDF
+#### 7/5分
+* [ゲノムインフォマティクス・トレーニングコース概要]()
+* [UNIX基本コマンド](https://github.com/nibb-unix/gitc201902-unix/blob/master/documents/1_UNIX.pdf)
+* [エディタとスクリプト](https://github.com/nibb-unix/gitc201902-unix/blob/master/documents/2_EmacsEditor_2019.pdf)
+* [R入門](https://github.com/nibb-unix/gitc201902-unix/blob/master/documents/3_R.pdf)
+
+#### 7/6分
+* [NGS基本データフォーマット](https://github.com/nibb-unix/gitc201902-unix/blob/master/documents/4_NGSformat.pdf)
+* [クオリティコントロールとNGS基本ツール](https://github.com/nibb-unix/gitc201902-unix/blob/master/documents/5_qual_tool.pdf)
+* [UNIXによるテキストファイル処理](https://github.com/nibb-unix/gitc201902-unix/blob/master/documents/6_text_command.pdf)
+* [生物情報解析システムの紹介](https://github.com/nibb-unix/gitc201902-unix/blob/master/documents/7_bias_sshscp_.pdf)
+
 
 ## UNIX 環境の構築に関する資料
 
