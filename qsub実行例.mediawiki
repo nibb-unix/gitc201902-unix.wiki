@@ -22,6 +22,6 @@ qsub で実行
   [user@bias5-login ~] qsub exec_bowtie2.sh
 
 実行状況の確認
-  [user@bias5-login ~] qstat
+  [user@bias5-login ~] qstat -u username
 
 生物情報解析システムWikiページ (http://www.nibb.ac.jp/cproom/wiki3/)
