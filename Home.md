@@ -89,5 +89,6 @@ R
 ## アンケート
 * [受講後、アンケートにご協力ください](https://goo.gl/forms/8xrQv1Ls7NMBcwCw2)
 
-## 実践編
-* [GITC2019春コースサポートページ](https://github.com/nibb-gitc/gitc2019mar-rnaseq/wiki)
+## NIBB GITC 2019 春 実践編
+* [コースサポートページ](https://github.com/nibb-gitc/gitc2019mar-rnaseq/wiki)
+＊ 宿題のページも作成してあります。
