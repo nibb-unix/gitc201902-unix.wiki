@@ -30,8 +30,8 @@
 * [クオリティコントロールとNGS基本ツール](https://github.com/nibb-unix/gitc201902-unix/blob/master/documents/5_qual_tool.pdf)
 * [UNIXによるテキストファイル処理](https://github.com/nibb-unix/gitc201902-unix/blob/master/documents/6_text_command.pdf)
 * [生物情報解析システムの紹介](https://github.com/nibb-unix/gitc201902-unix/blob/master/documents/7_bias_sshscp_.pdf)
-
-
+ (補足資料 [[qsub実行例]])
+
 ## UNIX 環境の構築に関する資料
 
 PDF
