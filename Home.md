@@ -36,7 +36,7 @@
 * [回答]()
 
 #### 講義資料補足
-* [[qsub　実行例|qsub-実行例]]
+* [qsub　実行例](https://github.com/nibb-unix/gitc201902-unix/wiki/qsub実行例)
 
 #### サンプルデータ
 
