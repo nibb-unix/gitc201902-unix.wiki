@@ -40,7 +40,7 @@
 
 #### サンプルデータ
 
-* [サンプルデータ] comming soon
+* [サンプルデータ](http://www.nibb.ac.jp/cproom/gitc/gitc2019.html)
 
 ## UNIX 環境の構築に関する資料
 
