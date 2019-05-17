@@ -23,7 +23,7 @@ ${PBS_O_WORKDIR} にはqsubを実行しているカレントディレクトリ�
 qsub で実行
   [user@bias5-login ~] qsub exec_bowtie2.sh
 
-実行状況の確認
+実行状況の確認。何も出力されなければ終了している。
   [user@bias5-login ~] qstat -u username
 
 ログアウトしてリモート端末に戻る
