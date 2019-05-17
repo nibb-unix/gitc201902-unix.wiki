@@ -18,7 +18,7 @@ exec_bowtie2.sh の内容
   bowtie2-build ecoli_genome.fa ecoli
   bowtie2 -p ${NCPUS} -U ecoli.fastq -x ecoli -S ecoli.sam
 
-${PBS_O_WORKDIR} にはqsubを実行しているカレントディレクトリ名、${NCPUS}には２行目で設定したCPU数(8)が入る。
+${PBS_O_WORKDIR} にはqsubを実行しているカレントディレクトリ名、${NCPUS}には２行目で設定した本ジョブで使用するCPU数(8)が入る。
 
 qsub で実行
   [user@bias5-login ~] qsub exec_bowtie2.sh
