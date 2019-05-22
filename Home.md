@@ -38,10 +38,6 @@
 * [復習問題](https://github.com/nibb-unix/gitc201902-unix/blob/master/documents/exercise.pdf)
 * [回答](https://github.com/nibb-unix/gitc201902-unix/blob/master/documents/answer.pdf)
 
-#### サンプルデータ
-
-* [サンプルデータ](http://www.nibb.ac.jp/cproom/gitc/gitc2019.html)
-
 ## UNIX 環境の構築に関する資料
 
 PDF
